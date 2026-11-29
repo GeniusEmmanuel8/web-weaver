@@ -151,7 +151,7 @@ function formulaOneStages(graphName: string): DecisionStage[] {
     ] },
     { id: "close", title: "Close the pitch", options: [
       { id: "fan-benefit", label: "Make race data useful", subtitle: "Help every fan understand what changed and who has the edge next.", pro: "Human and memorable", con: "Less technical detail", why: "This makes the outcome about better fan decisions, not model novelty.", downstream: "The closing screen connects the live data path to a simpler fan experience.", impact: { latencyMs: 10, monthlyCost: 8, strain: 12 } },
-      { id: "builder-benefit", label: "Composable race intelligence", subtitle: "Show a clean pipeline from public F1 data to a product-ready forecast.", pro: "Strong technical story", con: "Less emotional", why: "This frames Webbed as an architecture tool and the F1 app as proof.", downstream: "The closing explains how each decision became an implementation-ready plan.", impact: { latencyMs: 14, monthlyCost: 12, strain: 18 } },
+      { id: "builder-benefit", label: "Composable race intelligence", subtitle: "Show a clean pipeline from public F1 data to a product-ready forecast.", pro: "Strong technical story", con: "Less emotional", why: "This frames Web Weaver as an architecture tool and the F1 app as proof.", downstream: "The closing explains how each decision became an implementation-ready plan.", impact: { latencyMs: 14, monthlyCost: 12, strain: 18 } },
     ] },
   ];
 }
@@ -231,7 +231,7 @@ export function generateBrief(idea: string): BriefSection[] {
 
 export function titleFromIdea(idea: string): string {
   const trimmed = idea.trim();
-  if (!trimmed) return "Webbed Project";
+  if (!trimmed) return "Web Weaver Project";
   const words = trimmed.split(/\s+/).slice(0, 6).join(" ");
   return words.charAt(0).toUpperCase() + words.slice(1);
 }
