@@ -107,7 +107,7 @@ function downloadText(filename: string, content: string, type: string) {
 }
 
 function filenameFromTitle(title: string) {
-  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "webbed-project";
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "web-weaver-project";
 }
 
 function downstreamGraphIds(graphs: DecisionGraph[], graphId: string) {
@@ -912,7 +912,7 @@ export default function App() {
               }
               : current);
           } catch {
-            setGenerationWarning(`${graph.name} could not be generated, so Webbed is showing its starter plan.`);
+            setGenerationWarning(`${graph.name} could not be generated, so Web Weaver is showing its starter plan.`);
             notify(`${graph.name} kept its local planning fallback.`);
           } finally {
             setArchitectingGraphIds((current) => current.filter((graphId) => graphId !== graph.id));
@@ -937,7 +937,7 @@ export default function App() {
           {light ? <Moon size={18} /> : <Sun size={18} />}
         </button>
         <section className="hero-copy">
-          <span className="brand">Web Design</span>
+          <span className="brand">Web Weaver</span>
           <h1>Stop rewriting prompts.<span>Edit<br />the decisions</span>behind the output.</h1>
           <p>Turn a rough idea into sequential decision webs, rewire the flow, and generate a build-ready project from the chosen path.</p>
           <div className="feature-row"><span>Multi-web planning</span><span>Edge rewiring</span><span>Live output</span></div>
@@ -971,7 +971,7 @@ export default function App() {
   return (
     <main className={`workspace ${light ? "theme-light" : "theme-dark"}`}>
       <header className="workspace-header">
-        <div className="workspace-title"><button className="brand-button" type="button" onClick={() => setScreen("setup")}>Webbed</button><span /><div><small>Decision canvas</small><h1>{project.title}</h1></div></div>
+        <div className="workspace-title"><button className="brand-button" type="button" onClick={() => setScreen("setup")}>Web Weaver</button><span /><div><small>Decision canvas</small><h1>{project.title}</h1></div></div>
         <div className="header-actions">
           <button className="icon-button output-toggle" type="button" title="Open build handoff" aria-expanded={showOutput} onClick={() => setShowOutput((open) => !open)}><FileJson size={17} /></button>
           <span className="model-badge"><Sparkles size={13} /> {project.model}</span>

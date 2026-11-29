@@ -565,7 +565,7 @@ const server = createServer(async (request, response) => {
       await assessRoute(request, response);
     } catch (error) {
       const message = error instanceof Error ? error.message : "Ollama impact assessment failed.";
-      console.warn("Webbed Ollama assessment unavailable:", message);
+      console.warn("Web Weaver Ollama assessment unavailable:", message);
       sendJson(response, 502, { error: message });
     }
     return;
@@ -576,7 +576,7 @@ const server = createServer(async (request, response) => {
       await validateEdge(request, response);
     } catch (error) {
       const message = error instanceof Error ? error.message : "Ollama edge validation failed.";
-      console.warn("Webbed Ollama edge validation unavailable:", message);
+      console.warn("Web Weaver Ollama edge validation unavailable:", message);
       sendJson(response, 502, { error: message });
     }
     return;
@@ -587,7 +587,7 @@ const server = createServer(async (request, response) => {
       await generateOllamaBlueprint(request, response);
     } catch (error) {
       const message = error instanceof Error ? error.message : "Ollama blueprint generation failed.";
-      console.error("Webbed Ollama blueprint generation failed:", message);
+      console.error("Web Weaver Ollama blueprint generation failed:", message);
       sendJson(response, 502, { error: message });
     }
     return;
@@ -603,7 +603,7 @@ const server = createServer(async (request, response) => {
       await generateBuildBrief(request, response);
     } catch (error) {
       const message = error instanceof Error ? error.message : "Gemini build brief generation failed.";
-      console.error("Webbed Gemini build brief failed:", message);
+      console.error("Web Weaver Gemini build brief failed:", message);
       sendJson(response, 502, { error: message });
     }
     return;
@@ -630,11 +630,11 @@ const server = createServer(async (request, response) => {
     sendJson(response, 200, { blueprints, model });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Gemini generation failed.";
-    console.error("Webbed Gemini generation failed:", message);
+    console.error("Web Weaver Gemini generation failed:", message);
     sendJson(response, 502, { error: message });
   }
 });
 
 server.listen(port, "127.0.0.1", () => {
-  console.log(`Webbed API listening on http://127.0.0.1:${port}`);
+  console.log(`Web Weaver API listening on http://127.0.0.1:${port}`);
 });
