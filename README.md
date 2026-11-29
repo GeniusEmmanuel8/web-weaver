@@ -1,4 +1,4 @@
-# Web Design
+# Web Weaver
 
 Turn a project idea into editable decision graphs and a project brief.
 
