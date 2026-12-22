@@ -22,7 +22,7 @@ Add your Gemini API key to the local .env file. For Ollama generation and compat
 - Gemini can finalize selected decisions into a build brief.
 - Optional Backboard records decision events when BACKBOARD_API_KEY is configured.
 
-Cost, latency, and strain are AI planning estimates, not measured infrastructure results. Generated provider names and capabilities need verification before implementation. A starter-plan indicator appears when generation fails.
+Cost, latency, and strain are AI planning estimates.
 
 AWS, Vultr, and Tiger Data integrations are not part of this submission.
 
